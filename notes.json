@@ -224,6 +224,13 @@
   "body": "<!-- amity:notes -->\n\n<!-- lang:en -->\n## Improved\n- **Menus:** both the D-pad and the left stick move through the menus on a controller.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Melhorias\n- **Menus:** no controle, tanto o direcional quanto o analógico esquerdo navegam pelos menus.\n<!-- /lang -->\n\n</details>\n"
  },
  {
+  "tag_name": "quest@0.14.0",
+  "published_at": "2026-12-30T23:12:58Z",
+  "draft": false,
+  "prerelease": false,
+  "body": "<!-- amity:notes -->\n![Grand Quest 0.14.0: trade gear with friends](https://github.com/matheussartori/amity-games-releases/releases/download/quest@0.14.0/banner.webp)\n\n<!-- lang:en -->\n## Highlights\n\n### Trade with friends\nWeapons, armour, boxes, chests and forge materials are now in Items, in Amity. Pick a friend and trade face to face, or send an offer they answer later. It needs the latest Amity.\n\n## New\n\n- **What stays with you:** gear a hero is wearing or that you locked. Take it off or unlock it to trade.\n- **During the game:** a trade shows up in your stash as soon as it is done.\n\n## Fixed\n\n- Stability and security improvements.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Destaques\n\n### Troque com amigos\nArmas, armaduras, caixas, baús e materiais da forja agora aparecem em Itens, no Amity. Escolha um amigo e troquem na hora, ou mande uma proposta para responder depois. Precisa do Amity mais recente.\n\n## Novidades\n\n- **O que não sai de você:** equipamento que um herói está usando ou que você bloqueou. Para trocar, tire ou desbloqueie.\n- **Durante o jogo:** a troca aparece no seu baú assim que termina.\n\n## Correções\n\n- Melhorias de estabilidade e segurança.\n<!-- /lang -->\n\n</details>\n"
+ },
+ {
   "tag_name": "quest@0.13.0",
   "published_at": "2026-12-30T05:25:07Z",
   "draft": false,
@@ -271,13 +278,6 @@
   "draft": false,
   "prerelease": false,
   "body": "<!-- amity:notes -->\n\n<!-- lang:en -->\n## Highlights\n\n### Play by touch\nPlay a run on a phone: a stick to walk, Attack, Jump, Guard and Pause on screen, with a HUD sized for a phone.\n\n### Heroes repainted\nThe heroes' clothes and capes are repainted in clean blocks of colour, at twice the detail, with clean, smooth edges. Hero sets no longer paint over the arms, and Finn has a proper closed smile.\n\n## Improved\n- **Lumi:** her teleport glides now, and Z, Up or Down cancel it from its second moment.\n- **Controllers:** the game follows the controller in your hands, and a D-pad press that wakes it already moves the menu.\n\n## Fixed\n- Stability and security improvements.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Destaques\n\n### Jogue por toque\nJogue uma aventura no celular: analógico para andar, Atacar, Pular, Defender e Pausar na tela, com um HUD do tamanho de um celular.\n\n### Heróis repintados\nAs roupas e capas dos heróis foram repintadas em blocos de cor limpos, com o dobro de detalhe e bordas lisas. Os conjuntos dos heróis não pintam mais por cima dos braços, e o Finn ganhou um sorriso fechado de verdade.\n\n## Melhorias\n- **Lumi:** o teleporte dela agora desliza, e Z, Cima ou Baixo o cancelam a partir do segundo instante.\n- **Controles:** o jogo segue o controle que está na sua mão, e o toque no direcional que o desperta já move o menu.\n\n## Correções\n- Melhorias de estabilidade e segurança.\n<!-- /lang -->\n\n</details>\n"
- },
- {
-  "tag_name": "quest@0.7.0",
-  "published_at": "2026-12-13T03:42:24Z",
-  "draft": false,
-  "prerelease": false,
-  "body": "<!-- amity:notes -->\n\n<!-- lang:en -->\n## Improved\n- **Menus:** both the D-pad and the left stick move through the menus on a controller.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Melhorias\n- **Menus:** no controle, tanto o direcional quanto o analógico esquerdo navegam pelos menus.\n<!-- /lang -->\n\n</details>\n"
  },
  {
   "tag_name": "wildbound@0.14.0",
