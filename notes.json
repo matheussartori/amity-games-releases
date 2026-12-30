@@ -280,6 +280,13 @@
   "body": "<!-- amity:notes -->\n\n<!-- lang:en -->\n## Improved\n- **Menus:** both the D-pad and the left stick move through the menus on a controller.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Melhorias\n- **Menus:** no controle, tanto o direcional quanto o analógico esquerdo navegam pelos menus.\n<!-- /lang -->\n\n</details>\n"
  },
  {
+  "tag_name": "wildbound@0.14.0",
+  "published_at": "2026-12-30T23:12:03Z",
+  "draft": false,
+  "prerelease": false,
+  "body": "<!-- amity:notes -->\n![Wildbound 0.14.0: trade pets with friends](https://github.com/matheussartori/amity-games-releases/releases/download/wildbound@0.14.0/banner.webp)\n\n<!-- lang:en -->\n## Highlights\n\n### Trade with friends\nYour pets, eggs and the items in your bag are now in Items, in Amity. Pick a friend and trade face to face, or send an offer they answer later. It needs the latest Amity.\n\n### Pets that evolve by trade\nSome forms were waiting for a trade. A pet that arrives in one can now take that step.\n\n## New\n\n- **What stays with you:** a pet in your party, holding an item or locked, the egg you are hatching, and charms.\n- **During the game:** a trade shows up in your box and bag as soon as it is done.\n\n## Fixed\n\n- Stability and security improvements.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Destaques\n\n### Troque com amigos\nSeus pets, ovos e os itens da bolsa agora aparecem em Itens, no Amity. Escolha um amigo e troquem na hora, ou mande uma proposta para responder depois. Precisa do Amity mais recente.\n\n### Pets que evoluem por troca\nAlgumas formas esperavam por uma troca. O pet que chega em uma agora pode dar esse passo.\n\n## Novidades\n\n- **O que não sai de você:** pet no time, segurando um item ou bloqueado, o ovo que está chocando e os amuletos.\n- **Durante o jogo:** a troca aparece na sua caixa e na bolsa assim que termina.\n\n## Correções\n\n- Melhorias de estabilidade e segurança.\n<!-- /lang -->\n\n</details>\n"
+ },
+ {
   "tag_name": "wildbound@0.13.0",
   "published_at": "2026-12-30T05:23:10Z",
   "draft": false,
@@ -327,13 +334,6 @@
   "draft": false,
   "prerelease": false,
   "body": "<!-- amity:notes -->\n\n<!-- lang:en -->\n## Highlights\n\n### A world you can hear\nThe sounds of the original are back: coins, the gift sting, the lantern chime, knocks, your lead's call, the tamer's level-up and the rest at home. The binoculars chime and point, the Apex has its bell, the Aurora hums. A legend can be heard on the map, its omens in the sky grow with its distance, and a mythic's cry and theme sound low under the woods.\n\n### Play by touch\nWalk the field on a phone, with Use and Menu on screen.\n\n## Improved\n- **Battles:** a heal glows and an evolution bursts.\n- **Menus:** the battle menu and the Esc menu tick, confirm and step back with sound.\n- **The yard:** other players move smoothly between updates, and after a duel no one is drawn where they stood before it.\n- **Controllers:** the game follows the controller in your hands, and a D-pad press that wakes it already moves the menu.\n\n## Fixed\n- The yard's healing station plays its sound for whoever used it.\n- The Shotgun's shot can be heard, and the Shotgun and the Nuke sit properly in the hand.\n- Closing the window gives up the expedition, and an expedition that ended stays closed.\n- Stability and security improvements.\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Destaques\n\n### Um mundo que se ouve\nOs sons do original estão de volta: moedas, a vinheta do presente, o sino da lanterna, as batidas na porta, o chamado do seu líder, o nível novo do domador e o descanso em casa. O binóculo toca e aponta, o Ápice tem seu sino, a Aurora zumbe. Uma lenda pode ser ouvida no mapa, os sinais no céu crescem conforme a distância, e o grito e o tema de um mítico soam baixinho sob a mata.\n\n### Jogue por toque\nAnde pelo campo no celular, com Usar e Menu na tela.\n\n## Melhorias\n- **Batalhas:** a cura brilha e a evolução explode em luz.\n- **Menus:** o menu de batalha e o do Esc fazem som ao mover, confirmar e voltar.\n- **O quintal:** os outros jogadores se movem suaves entre as atualizações, e depois de um duelo ninguém aparece onde estava antes dele.\n- **Controles:** o jogo segue o controle que está na sua mão, e o toque no direcional que o desperta já move o menu.\n\n## Correções\n- A estação de cura do quintal toca o som para quem a usou.\n- O tiro da Shotgun agora se ouve, e a Shotgun e a Nuke ficam direito na mão.\n- Fechar a janela desiste da expedição, e uma expedição que acabou continua fechada.\n- Melhorias de estabilidade e segurança.\n<!-- /lang -->\n\n</details>\n"
- },
- {
-  "tag_name": "wildbound@0.6.0",
-  "published_at": "2026-12-13T03:42:51Z",
-  "draft": false,
-  "prerelease": false,
-  "body": "<!-- amity:notes -->\n\n<!-- lang:en -->\n## Highlights\n\n### Play with a controller\nWalk with the left stick or the D-pad, use things with A and open the game menu with Start. The pad also drives the menus and fights, B goes back, and LB/RB switch the menu's tabs.\n\n<!-- /lang -->\n\n<details>\n<summary><b>Português</b></summary>\n\n<!-- lang:pt -->\n## Destaques\n\n### Jogue com controle\nAnde com o analógico esquerdo ou o direcional, use objetos com A e abra o menu do jogo com Start. O controle também comanda os menus e as batalhas, B volta, e LB/RB trocam as abas do menu.\n\n<!-- /lang -->\n\n</details>\n"
  },
  {
   "tag_name": "party@0.10.0",
